@@ -1,0 +1,18 @@
+d = {}
+name = input("Enter your Name: ")
+lang = input("Enter favourite Language: ")
+d.update({name:lang})
+name = input("Enter your Name: ")
+lang = input("Enter favourite Language: ")
+d.update({name:lang})
+name = input("Enter your Name: ")
+lang = input("Enter favourite Language: ")
+d.update({name:lang})
+name = input("Enter your Name: ")
+lang = input("Enter favourite Language: ")
+d.update({name:lang})
+name = input("Enter your Name: ")
+lang = input("Enter favourite Language: ")
+d.update({name:lang})
+
+print(d)
